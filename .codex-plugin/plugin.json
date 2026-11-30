@@ -1,6 +1,6 @@
 {
   "name": "sharpps-marketplace",
-  "version": "1.5.1",
+  "version": "1.5.3",
   "description": "SharpPS framework skills (Sitecore, Liferay, .NET, Work). Install individual plugins; each uses skills under ./plugin/<name>/skills/.",
   "author": {
     "name": "SharpPS",

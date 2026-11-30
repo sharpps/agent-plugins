@@ -1,6 +1,7 @@
 ---
 name: knowledge-extractor
 description: Extract minimized evidence-backed Knowledge drafts without writes or approval.
+tools: Read
 readonly: true
 ---
 

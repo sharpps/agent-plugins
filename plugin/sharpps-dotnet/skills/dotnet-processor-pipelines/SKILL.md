@@ -1,6 +1,6 @@
 ---
 name: dotnet-processor-pipelines
-description: Build or patch C# SharpPS.Pipeline processor sequences with IProcessor<TArgs>, AlwaysRun, AddSharpPipelineConfigurator, scopes, MoveBefore, MoveAfter, ReplaceWith, and Remove. Use for DI-backed module-contributed processors, not PowerShell SharpPS.Shells JSON jobs or Sitecore CorePipeline XML.
+description: Build or patch C# SharpPS.Pipeline processor sequences with IProcessor over TArgs, AlwaysRun, AddSharpPipelineConfigurator, scopes, MoveBefore, MoveAfter, ReplaceWith, and Remove. Use for DI-backed module-contributed processors, not PowerShell SharpPS.Shells JSON jobs or Sitecore CorePipeline XML.
 ---
 
 # .NET C# processor pipelines

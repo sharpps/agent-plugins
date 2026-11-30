@@ -1,7 +1,7 @@
 {
   "name": "sharpps-mcp",
   "displayName": "SharpPS",
-  "version": "1.5.1",
+  "version": "1.5.3",
   "description": "SharpPS services over MCP: Replayr for remote Playwright testing, Identity Groups, Chrome Remote DevTools, remote Shells, and Knowledge retrieval.",
   "author": {
     "name": "SharpPS"

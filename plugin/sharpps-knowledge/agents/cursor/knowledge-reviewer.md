@@ -1,6 +1,7 @@
 ---
 name: knowledge-reviewer
 description: Independently challenge Knowledge candidate evidence and applicability; recommend decisions to the parent only.
+tools: Read
 readonly: true
 ---
 
