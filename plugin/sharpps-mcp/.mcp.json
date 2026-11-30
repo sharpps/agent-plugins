@@ -15,10 +15,6 @@
     "SharpPS Chrome Remote DevTools": {
       "type": "http",
       "url": "https://cloud.sharpps.dpdns.org/chrome/mcp"
-    },
-    "SharpPS Knowledge": {
-      "type": "http",
-      "url": "https://cloud.sharpps.dpdns.org/knowledge/mcp"
     }
   }
 }
