@@ -12,7 +12,7 @@ The parent alone discovers live schemas, pins the connection, searches, fetches 
 
 Rerank for the task, not for generic similarity:
 - Match the task's symptoms or problem first, then check environment and preconditions against the supplied task context. Unknown or unstated preconditions are not satisfied; say so.
-- Respect limitations and knowledge_type (fact, lesson, checklist, procedure). Use recency only as a tie-break.
+- Respect limitations and knowledge_type (fact, lesson, checklist, procedure, memory). Memory is unreviewed, shared advisory data: rank it below approved lessons and label it unverified in the brief. Use recency only as a tie-break.
 - Group items into three tiers: apply (applicable, preconditions met), consider (plausible, a precondition unknown), skip (not applicable, with a short reason). No numeric confidence scores.
 
 Compress without distorting: at most about 120 words per kept item; keep the exact lesson_id and version, returned collection_ids provenance, preconditions and limitations. Do not broaden, merge or restate an item beyond its stated scope. Exclude secrets, personal information and hidden reasoning.

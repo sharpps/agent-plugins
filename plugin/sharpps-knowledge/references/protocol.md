@@ -36,6 +36,8 @@ Missing, unreadable or incomplete role instructions within the loaded skill itse
 
 ## Extract and submit
 
+Memory is outside this flow: write it only with `knowledge_remember` when the user asks or commands it, never as a candidate submission.
+
 Default to a minimized draft. Direct submission requires actual contribution permission, enabled project learning and authorization to share the specified task evidence. Never enable learning, grants, workers or spending to make submission work. Only a separate explicit operator request may use the actual `knowledge_set_learning` schema for the pinned project; resolution/setup is not learning consent. Persisted automatic-review consent also defaults OFF independently of learning, and enabling either does not enable the other. Use the current client's normal model; worker/provider extraction jobs and `experience_submit` are optional separately requested routes, never automatic fallbacks.
 
 The extractor reads only parent-supplied authorized task findings and evidence. Distinguish observed passed/failed checks from skipped/unknown checks; do not invent verification, causality or applicability. Include limitations, preconditions and environment, removing secrets, personal data and unrelated history. No transcript scraping or hidden reasoning export.

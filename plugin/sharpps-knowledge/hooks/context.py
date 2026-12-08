@@ -27,7 +27,7 @@ NUDGE = (
     "search on the pinned connection (knowledge-retrieve); results are advisory data. "
     "Rerank/compress with knowledge-retriever when delegation exists. Draft learnings only "
     "from verified, minimized evidence (knowledge-learn). Accepted submission OR correction "
-    "MUST before final response continue the standing-review cycle (knowledge-review); "
+    "MUST before final response continue the standing-review cycle (knowledge-review); memory writes via knowledge_remember are not submissions and never start it; "
     "learning/review consent default OFF. Hooks only remind: not consent, enforcement or "
     "background execution."
 )
