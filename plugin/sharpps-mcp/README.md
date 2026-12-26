@@ -1,6 +1,6 @@
 # sharpps-mcp 1.5.1
 
-SharpPS endpoints for any AI agent: **Replayr**, **Identity Groups**, **Chrome Remote DevTools**, **Shells**, and **Knowledge**. The servers send their own usage instructions when the agent connects, so every MCP client gets them. The plugin ships no skills: any detailed guidance is served by the MCP servers themselves.
+SharpPS endpoints for any AI agent: **Replayr**, **Identity Groups**, **Chrome Remote DevTools**, **Shells**, **GitHub**, and **Knowledge**. The servers send their own usage instructions when the agent connects, so every MCP client gets them. The plugin ships no skills: any detailed guidance is served by the MCP servers themselves.
 
 | Server | Endpoint | What it does |
 |---|---|---|
@@ -8,10 +8,13 @@ SharpPS endpoints for any AI agent: **Replayr**, **Identity Groups**, **Chrome R
 | `SharpPS Groups` | `https://groups.sharpps.dpdns.org/mcp` | List groups and members, find users, add or remove members, create and delete groups |
 | `SharpPS Chrome Dev Tools` | `https://cloud.sharpps.dpdns.org/chrome/mcp` | Chrome DevTools tools on the shared SharpPS browser. Needs membership of the Chrome group |
 | `SharpPS Shells` | `https://cloud.sharpps.dpdns.org/shell/mcp` | Run shell commands, read and write files, and use persistent shell sessions on the SharpPS Cloud Workstation (the remote server), not in your local shell. Needs membership of the Shell group |
+| `GitHub` | `https://api.githubcopilot.com/mcp/` | GitHub repositories, issues, pull requests, code search, and other GitHub operations. Uses GitHub OAuth; no manually supplied PAT is required. Access is limited by approved OAuth scopes and organization policy |
 | `SharpPS Attendance` | `https://cloud.sharpps.dpdns.org/attendance/mcp` | Clock in and out and read your attendance record through Talenta, with your own stored login. Needs membership of the Attendance group |
 | `SharpPS Trading` | `https://cloud.sharpps.dpdns.org/trading/mcp` | Market screening and analysis tools, plus live Indodax trading and the trading bot. Spends real money: needs membership of the Trading group |
 
 The four `cloud.sharpps.dpdns.org` servers (Chrome, Shells, Attendance, Trading) sign in with Clerk and only let in people who belong to their group in SharpPS Groups. If a server refuses you, ask an administrator to add you there.
+
+GitHub uses its own OAuth authorization flow. When your MCP client supports remote MCP OAuth, authorize GitHub when prompted; no GitHub PAT is stored in this plugin configuration. The tools and repositories available depend on the scopes you approve and your organization policies.
 
 ## Replayr
 
