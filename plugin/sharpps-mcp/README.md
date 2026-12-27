@@ -1,6 +1,6 @@
 # sharpps-mcp 1.5.1
 
-SharpPS endpoints for any AI agent: **Replayr**, **Identity Groups**, **Chrome Remote DevTools**, **Shells**, **Knowledge**, and **Github Copilot MCP**. The servers send their own usage instructions when the agent connects, so every MCP client gets them. The plugin ships no skills: any detailed guidance is served by the MCP servers themselves.
+SharpPS endpoints for any AI agent: **Replayr**, **Identity Groups**, **Chrome Remote DevTools**, **Shells**, and **Knowledge**. The servers send their own usage instructions when the agent connects, so every MCP client gets them. The plugin ships no skills: any detailed guidance is served by the MCP servers themselves.
 
 | Server | Endpoint | What it does |
 |---|---|---|
@@ -10,14 +10,8 @@ SharpPS endpoints for any AI agent: **Replayr**, **Identity Groups**, **Chrome R
 | `SharpPS Shells` | `https://cloud.sharpps.dpdns.org/shell/mcp` | Run shell commands, read and write files, and use persistent shell sessions on the SharpPS Cloud Workstation (the remote server), not in your local shell. Needs membership of the Shell group |
 | `SharpPS Attendance` | `https://cloud.sharpps.dpdns.org/attendance/mcp` | Clock in and out and read your attendance record through Talenta, with your own stored login. Needs membership of the Attendance group |
 | `SharpPS Trading` | `https://cloud.sharpps.dpdns.org/trading/mcp` | Market screening and analysis tools, plus live Indodax trading and the trading bot. Spends real money: needs membership of the Trading group |
-| `Github Copilot MCP` | `https://api.githubcopilot.com/mcp/` | GitHub Copilot remote MCP server; authenticate through the client's supported GitHub authorization flow |
 
 The four `cloud.sharpps.dpdns.org` servers (Chrome, Shells, Attendance, Trading) sign in with Clerk and only let in people who belong to their group in SharpPS Groups. If a server refuses you, ask an administrator to add you there.
-
-## Github Copilot MCP
-
-- Endpoint: `https://api.githubcopilot.com/mcp/` (remote HTTP MCP)
-- Sign-in: use the GitHub authorization flow supported by your MCP client. Available tools and access depend on the GitHub account, granted permissions, and organization policies.
 
 ## Replayr
 

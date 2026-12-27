@@ -15,10 +15,6 @@
     "SharpPS Chrome Remote DevTools": {
       "type": "http",
       "url": "https://cloud.sharpps.dpdns.org/chrome/mcp"
-    },
-    "Github Copilot MCP": {
-      "type": "http",
-      "url": "https://api.githubcopilot.com/mcp/"
     }
   }
 }
